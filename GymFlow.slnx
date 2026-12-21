@@ -1,5 +1,0 @@
-<Solution>
-  <Project Path="GymFlow.API/GymFlow.API.csproj" />
-  <Project Path="GymFlow.Business/GymFlow.Business.csproj" />
-  <Project Path="GymFlow.Data/GymFlow.Data.csproj" />
-</Solution>
